@@ -9,6 +9,17 @@
     "./timestamps": "./src/timestamps.js",
     "./errors": "./src/errors.js"
   },
+  "files": [
+    "src"
+  ],
   "keywords": ["sequential", "utils", "timestamps", "errors"],
-  "license": "MIT"
+  "author": "lanmower",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AnEntrypoint/sequential-utils.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
 }
