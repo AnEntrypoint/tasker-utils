@@ -21,5 +21,3 @@ export function parseISO(isoString) {
     return null;
   }
 }
-
-export default { nowISO, createTimestamps, updateTimestamp, parseISO };

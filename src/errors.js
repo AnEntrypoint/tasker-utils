@@ -31,5 +31,3 @@ export function normalizeError(error) {
   if (typeof error === 'object') return new SerializedError(error);
   return new SerializedError(new Error(String(error)));
 }
-
-export default { SerializedError, serializeError, normalizeError };
