@@ -1,19 +1,23 @@
-export function nowISO() {
-  return nowISO();
-}
+export {
+  nowISO,
+  nowUnix,
+  createTimestamps,
+  updateTimestamp,
+  isoToUnix,
+  unixToISO,
+  formatDuration,
+  timeAgo,
+  isExpired,
+  isWithinWindow,
+  addMs,
+  subtractMs,
+  getStartOfDay,
+  getEndOfDay
+} from '@sequential/timestamp-utilities';
 
-export function createTimestamps() {
-  return {
-    createdAt: nowISO(),
-    updatedAt: nowISO()
-  };
-}
+export { parseISO };
 
-export function updateTimestamp() {
-  return { updatedAt: nowISO() };
-}
-
-export function parseISO(isoString) {
+function parseISO(isoString) {
   if (!isoString) return null;
   try {
     return new Date(isoString);
