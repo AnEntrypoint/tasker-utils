@@ -1,5 +1,5 @@
 export function nowISO() {
-  return new Date().toISOString();
+  return nowISO();
 }
 
 export function createTimestamps() {
